@@ -1,0 +1,7 @@
+gradio
+plotly
+pandas
+numpy
+huggingface_hub
+google-genai
+trafilatura
